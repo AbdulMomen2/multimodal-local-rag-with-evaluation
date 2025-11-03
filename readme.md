@@ -1,5 +1,3 @@
-# 🤖 Multimodal RAG System
-
 A comprehensive **Retrieval-Augmented Generation (RAG)** system that processes PDF documents containing text, images, and tables. Users can upload PDFs and ask natural language questions about their content through an intuitive web interface.
 
 ## 🌟 Features
